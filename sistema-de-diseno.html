@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sistema de diseño · Aprendizaje Sistémico LAB</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A3BF0'/%3E%3Cpath d='M17 17 L41 41 M47 21 V47 H21' fill='none' stroke='%23fff' stroke-width='9'/%3E%3C/svg%3E">
+<!-- Tipografías web (licencia SIL OFL). Sin conexión se usa la pila de respaldo. En el sitio final se alojan en el propio dominio. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-flecha" viewBox="0 0 100 100"><path d="M12 12 L76 76 M87 19 V87 H19" fill="none" stroke="currentColor" stroke-width="20"/></symbol>
+  <symbol id="i-abajo" viewBox="0 0 16 16"><path d="M8 2 V13 M3 8.5 L8 13.5 L13 8.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-angulo" viewBox="0 0 16 16"><path d="M3 6 L8 11 L13 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tilde" viewBox="0 0 24 24"><path d="M5 12.5 L10 17.5 L19 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-aviso" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="M10 5 V11" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="14.25" r="1.25" fill="#fff"/></symbol>
+  <symbol id="i-signo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#1A3BF0"/><path d="M20 20 L40 40 M45.5 23.5 V45.5 H23.5" fill="none" stroke="#fff" stroke-width="7"/></symbol>
+</svg>
+<main>
+<div class="contenedor" style="padding-block: var(--e-5)"><a class="enlace" href="index.html">← Volver a la landing</a></div>
+<section class="anexo" aria-labelledby="t-anexo">
+  <div class="contenedor">
+    <span class="pildora pildora--azul">Sistema de diseño</span>
+    <h2 id="t-anexo" style="margin-top: var(--e-4)">El sistema, pieza por pieza</h2>
+    <p>Referencia interna: muestra colores, tipografías y los estados de botones y píldoras.</p>
+
+    <h3>Color</h3>
+    <div class="muestras">
+      <div class="muestra"><i style="background:#F4F3EF"></i><div><strong>Papel</strong><code>#F4F3EF</code>Fondo de la página</div></div>
+      <div class="muestra"><i style="background:#1A3BF0"></i><div><strong>Azul</strong><code>#1A3BF0</code>Acento único. Sobre papel 6,46:1</div></div>
+      <div class="muestra"><i style="background:#111114"></i><div><strong>Tinta</strong><code>#111114</code>Texto y trazos. Sobre papel 16,98:1</div></div>
+      <div class="muestra"><i style="background:#4B4C56"></i><div><strong>Tinta suave</strong><code>#4B4C56</code>Texto secundario. 7,67:1</div></div>
+      <div class="muestra"><i style="background:#E4E8FF"></i><div><strong>Azul tenue</strong><code>#E4E8FF</code>Fondo de apoyo</div></div>
+      <div class="muestra"><i style="background:#1029B8"></i><div><strong>Azul oscuro</strong><code>#1029B8</code>Estado al pasar el cursor</div></div>
+      <div class="muestra"><i style="background:#FFFFFF"></i><div><strong>Blanco</strong><code>#FFFFFF</code>Texto sobre azul. 7,17:1</div></div>
+    </div>
+
+    <h3>Tipografía</h3>
+    <div class="especimen">
+      <p style="font: 800 4.5rem/1 var(--fuente-titulos); letter-spacing: -0.035em">Desafío real<small>Outfit 800 · solo en el bloque de color, rotado</small></p>
+      <p style="font: 600 var(--t-h1)/1.05 var(--fuente-titulos); letter-spacing: -0.02em">Capacidad de respuesta<small>Outfit 600 · título principal</small></p>
+      <p style="font: 600 var(--t-h2)/1.1 var(--fuente-titulos)">Un proyecto en tres etapas<small>Outfit 600 · título de sección</small></p>
+      <p class="bajada">Cada etapa deja un resultado propio.<small>Figtree 400 · bajada</small></p>
+      <p>Se investiga dónde y cómo aprende hoy la organización, y qué lo frena.<small>Figtree 400 · texto, 17 px en celular y 18 px en escritorio</small></p>
+    </div>
+
+    <h3>Botones y píldoras</h3>
+    <div class="fila">
+      <a class="boton" href="#t-anexo">Principal</a>
+      <a class="boton" href="#t-anexo" style="background:var(--azul-oscuro);border-color:var(--azul-oscuro)">Con cursor encima</a>
+      <a class="boton simula-foco" href="#t-anexo" style="border-radius:999px">Con foco de teclado</a>
+      <a class="boton boton--contorno" href="#t-anexo">Secundario</a>
+    </div>
+    <div class="fila fila--azul"><a class="boton boton--claro" href="#t-anexo">Sobre azul</a><span class="pildora pildora--clara">Píldora sobre azul</span></div>
+    <div class="fila fila--tinta"><a class="boton boton--claro" href="#t-anexo">Sobre tinta</a></div>
+    <div class="fila" style="margin-top: var(--e-4)">
+      <span class="pildora">Contorno</span><span class="pildora pildora--azul">Azul</span><span class="pildora pildora--tenue">Tenue</span>
+    </div>
+
+  </div>
+</section>
+</main>
+</body>
+</html>
