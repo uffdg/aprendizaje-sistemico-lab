@@ -36,7 +36,7 @@
     <nav class="pestanas" aria-label="Secciones de la página">
       <a href="#problema">Problema</a>
       <a href="#proyecto">Proyecto</a>
-      <a href="#para-quien">Para quién</a>
+      <a href="#entregables">Entregables</a>
       <a href="#quienes">Quiénes</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
@@ -199,10 +199,35 @@
   </div>
 </section>
 
+<!-- SECCIÓN: Qué se lleva la empresa -->
+<section class="seccion" id="entregables" aria-labelledby="t-entregables">
+  <div class="contenedor">
+    <div class="seccion__barra"><span class="pildora pildora--azul">04</span> Qué queda <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
+    <div class="seccion__cabecera">
+      <h2 id="t-entregables">Cinco entregables que quedan en la empresa.</h2>
+      <p class="bajada">Cada uno se construye sobre la organización y su desafío. Ninguno es una plantilla.</p>
+    </div>
+
+    <ol class="entregables">
+      <li class="entregable"><span class="entregable__num" aria-hidden="true">01</span><h3>Diagnóstico del aprendizaje organizacional</h3><p>Mapa de dinámicas, zonas donde se aprende, oportunidades y barreras.</p><span class="pildora">Etapa 1</span></li>
+      <li class="entregable"><span class="entregable__num" aria-hidden="true">02</span><h3>Modelo de aprendizaje propio</h3><p>Cómo se conectan entorno, estrategia, procesos de trabajo, conocimiento y decisiones en esa empresa.</p><span class="pildora">Etapa 2</span></li>
+      <li class="entregable"><span class="entregable__num" aria-hidden="true">03</span><h3>Diseño del rol ejecutivo</h3><p>Propósito, mandato, funciones, atribuciones, competencias y relación con el resto de la organización.</p><span class="pildora">Etapa 3</span></li>
+      <li class="entregable"><span class="entregable__num" aria-hidden="true">04</span><h3>Piloto documentado</h3><p>Diseño y registro de la prueba sobre un desafío real del negocio.</p><span class="pildora">Etapa 3</span></li>
+      <li class="entregable"><span class="entregable__num" aria-hidden="true">05</span><h3>Evaluación y recomendaciones</h3><p>Análisis de los resultados del piloto y condiciones para implementar, continuar o extender.</p><span class="pildora">Etapa 3</span></li>
+    </ol>
+
+    <div class="franja sobre-tinta">
+      <p class="franja__texto">El alcance de cada proyecto se define con la empresa en esa primera conversación.</p>
+      <svg class="flecha" aria-hidden="true"><use href="#i-flecha"/></svg>
+      <a class="boton boton--claro" href="#conversacion">Pedir una conversación</a>
+    </div>
+  </div>
+</section>
+
 <!-- SECCIÓN: Para quién es -->
 <section class="seccion compromiso" id="para-quien" aria-labelledby="t-para-quien">
   <div class="contenedor">
-    <div class="seccion__barra"><span class="pildora pildora--azul">04</span> Para quién <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
+    <div class="seccion__barra"><span class="pildora pildora--azul">05</span> Para quién <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
     <div class="seccion__cabecera">
       <h2 id="t-para-quien">Para empresas que atraviesan procesos de transformación y adaptación a los nuevos modelos que exige el mercado.</h2>
       <p class="bajada">Lo contratan la alta gerencia y los tomadores de decisiones que entienden que adaptarse ya no alcanza.</p>
@@ -216,7 +241,7 @@
 <!-- SECCIÓN: Quiénes lo conducen -->
 <section class="seccion" id="quienes" aria-labelledby="t-quienes">
   <div class="contenedor">
-    <div class="seccion__barra"><span class="pildora pildora--azul">05</span> Quiénes <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
+    <div class="seccion__barra"><span class="pildora pildora--azul">06</span> Quiénes <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
     <div class="seccion__cabecera">
       <h2 id="t-quienes">Lo conducen dos consultoras que ven este problema dentro de las empresas.</h2>
       <div class="prosa">
@@ -258,7 +283,7 @@
 <!-- SECCIÓN: Preguntas frecuentes -->
 <section class="seccion" id="preguntas" aria-labelledby="t-preguntas">
   <div class="contenedor">
-    <div class="seccion__barra"><span class="pildora pildora--azul">06</span> Preguntas <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
+    <div class="seccion__barra"><span class="pildora pildora--azul">07</span> Preguntas <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
     <div class="seccion__cabecera seccion__cabecera--sola">
       <h2 id="t-preguntas">Preguntas antes de pedir una conversación.</h2>
     </div>
@@ -304,7 +329,7 @@
 <!-- SECCIÓN: Cierre con bloque de contacto -->
 <section class="seccion" id="conversacion" aria-labelledby="t-conversacion">
   <div class="contenedor">
-    <div class="seccion__barra"><span class="pildora pildora--azul">07</span> Conversemos <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
+    <div class="seccion__barra"><span class="pildora pildora--azul">08</span> Conversemos <span class="circulo" aria-hidden="true"><svg><use href="#i-angulo"/></svg></span></div>
     <div class="cierre sobre-azul">
       <div class="cierre__texto">
         <h2 id="t-conversacion">El primer paso es una conversación sobre el desafío de su empresa.</h2>
@@ -355,7 +380,7 @@
       entradas.forEach(function (e) {
         if (!e.isIntersecting) return;
         enlaces.forEach(function (a) { a.removeAttribute('aria-current'); });
-        var id = { 'que-es': 'problema' }[e.target.id] || e.target.id;
+        var id = { 'que-es': 'problema', 'para-quien': 'entregables' }[e.target.id] || e.target.id;
         if (mapa[id]) mapa[id].setAttribute('aria-current', 'true');
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
