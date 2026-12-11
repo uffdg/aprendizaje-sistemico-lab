@@ -514,3 +514,7 @@ svg { display: block; }
 .futuro li:last-child { border-bottom: var(--trazo) solid var(--linea-suave); }
 @media (min-width: 60em) { .futuro > div:last-child { grid-column: 7 / span 6; } .futuro > ul { grid-column: auto; } }
 
+/* ============ 17. Textos finales del 11/12/2026 ============ */
+.h1__eco { display: block; margin-top: 0.5em; color: var(--azul); font-size: 0.58em; line-height: 1.15; letter-spacing: -0.01em; }
+.compromiso .tarjeta.aparte.aparte--solo { display: flex; justify-content: center; }
+.compromiso .tarjeta.aparte.aparte--solo .boton { margin: 0; }
